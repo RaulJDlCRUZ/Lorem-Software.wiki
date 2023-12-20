@@ -9,7 +9,7 @@ Para poder borrar una reserva necesitamos los mismos datos que utilizamos en hac
 -	id (núm. Reserva).
 -	Id Usuario.
 -	fechaReserva.
--       Id Ejemplar.
+-	Id Ejemplar.
 
 Al ser un requisito o funcionalidad que está totalmente relacionada con realizar una reserva porque, si no se realiza una reserva entonces no podremos borrar una de estas reservas, por lo tanto, al igual que necesitan los mismos datos tendrán algunos errores iguales y otros que serán similares.
 - Que cuando metamos algún dato del usuario alguno de ellos sea erróneo y no nos encuentre el usuario al que queremos comprobar para ver si hizo anteriormente la reserva y posterior a ello poder borrársela.
