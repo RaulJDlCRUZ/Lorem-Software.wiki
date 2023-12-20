@@ -4,9 +4,9 @@ Realizar una devolución:
 
 Este requisito o función consiste en, una vez realizado el préstamo de alguno de los ejemplares de los títulos que tenemos en nuestra base de datos de la biblioteca, poder registrar cuando se debe de realizar la devolución de este ejemplar y cuando se realiza esta devolución.
 Para poder realizar una devolución de un ejemplar necesitamos los siguientes datos:
--	ISBN.
+-	Id Ejemplar
 -	Id Usuario.
--	Identificador del ejemplar.
+-	Id Préstamo.
 -	Fecha inicio del préstamo.
 -	Fecha fin del préstamo.
 -	Activo.
