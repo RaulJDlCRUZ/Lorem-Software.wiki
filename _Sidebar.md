@@ -2,8 +2,8 @@
 -----------
 ### Accesos Directos a Documentación
 #### [Especificación de Requisitos](ERS)
-#### Diagrama de Casos de Uso
-#### Diagrama de Diseño
+#### [Diagrama de Casos de Uso](DiagCdU)
+#### [Diagrama de Diseño](DiagDi)
 #### [Planificación del Proyecto](PlanificacionProyecto)
 #### [Plan de Gestión de Configuración](CMP)
 ### Requisitos, Análisis y Diseño de cada función
