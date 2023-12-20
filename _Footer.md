@@ -14,4 +14,4 @@ Se pretende desarrollar un sistema web para la gestión de una biblioteca atendi
 
 -------------
 
-<Aquí van los enlaces al trello y tal> 
+[SonarCloud](https://sonarcloud.io/project/overview?id=RaulJDlCRUZ_Lorem-Software)
