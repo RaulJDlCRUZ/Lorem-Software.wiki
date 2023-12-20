@@ -7,7 +7,7 @@
 * Aqui va la foto
 #### Diagrama de Diseño
 * Aqui otra
-#### Planificación del Proyecto
+#### [Planificación del Proyecto](PlanificacionProyecto)
 #### [Plan de Gestión de Configuración](CMP)
 #### Requisitos, Análisis y Diseño de cada función
 * [RF1](RF1)
