@@ -5,12 +5,13 @@ Aplicar una penalización:
 Este requisito o función consiste en, una vez realizado el préstamo de alguno de los ejemplares de los títulos que tenemos en nuestra base de datos de la biblioteca, al venir el usuario a realizar la devolución del ejemplar que le prestamos, debemos de comprobar la fecha de fin del préstamo, si la fecha de fin es la misma a la fecha de hoy o es posterior a la fecha de hoy, entonces el ejemplar fue devuelto con éxito, si no coincide, entonces se le aplicará una penalización al usuario que realizó el préstamo y devolución del ejemplar.
 Para poder realizar una penalización necesitamos los siguientes datos:
 -	Id Usuario
+-	Id Ejemplar
 -	Nombre
 -	Apellidos
 -	Fecha Fin Penalización
 -	Fecha
--	Fecha Inicio
--	Fecha Fin
+-	FechaInicio
+-	FechaFin
 -	Activo
 
 Al ser un requisito o funcionalidad que está totalmente relacionada con el requisito o función de Realizar una Devolución de un préstamo de un ejemplar, va a tener que contemplar una serie de errores que no pueden producirse que serán muy parecidos o los mismos que al Realizar una Devolución pero añadiendo alguno que es propio de la función de Aplicar una Penalización:  
