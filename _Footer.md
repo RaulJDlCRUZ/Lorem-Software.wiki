@@ -15,3 +15,5 @@ Se pretende desarrollar un sistema web para la gestión de una biblioteca atendi
 -------------
 
 [SonarCloud](https://sonarcloud.io/project/overview?id=RaulJDlCRUZ_Lorem-Software)
+[Wiki o Documentación](https://github.com/RaulJDlCRUZ/Lorem-Software/wiki)
+[Repositorio](https://github.com/RaulJDlCRUZ/Lorem-Software/)
