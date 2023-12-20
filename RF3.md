@@ -9,7 +9,7 @@ Este requisito o función es, al igual que los dos requisitos anteriores, bastan
 Para poder dar de alta un ejemplar de cualquier título debemos de tener una serie de datos, lo cuales serían estos: 
 -	ISBN
 -	Id ejemplar
--	Titulo     
+-	Titulo      
 
 Al ser un requisito o funcionalidad muy parecida a dar de alta un título y depender de ella (si no tenemos un título, no podemos añadir un ejemplar de ese título), los errores que podemos tener con esta funcionalidad serán los mismos o muy parecidos a los de dar de alta, con alguno adicional:
 - Que el ID del ejemplar no coincida con el tipo esperado, es decir, que se introduzca otro tipo de dato o caracteres no válidos.
