@@ -5,7 +5,7 @@ Feature 4
 Dar de baja un ejemplar.
 
 Este requisito o función consiste en borrar/eliminar un ejemplar creado sobre un título en nuestro proyecto. Este está relacionado con dar de alta un ejemplar y, a su vez, con dar de baja un título, porque, al dar de baja un título que tengamos en nuestro software, instantáneamente, se darán de baja/eliminarán los ejemplares creados sobre estos títulos.
-Para poder dar de baja un ejemplar de cualquier título debemos conocer su identificador, único.
+Para poder dar de baja un ejemplar de cualquier título debemos conocer su identificador, único.  
 Al ser un requisito o funcionalidad muy parecida a dar de baja/eliminar un título y, que depende de ella y de dar de alta un título o un ejemplar (porque si no hay títulos o ejemplares no puede darse de baja ningún ejemplar), los errores que podemos tener con esta funcionalidad serán los mismos o muy parecidos a los de dar de baja un título, pero añadiendo alguno adicional específico para dar de baja un ejemplar:
 - Que el dato introducido para dar de baja el ejemplar no coincida con el tipo de dato que se espera, es decir, que se introduzcan caracteres que no corresponden al ID.
 - Que haya algún error con la base de datos del sistema.
