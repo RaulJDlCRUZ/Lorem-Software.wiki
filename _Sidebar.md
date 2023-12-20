@@ -19,6 +19,6 @@
 * [RF8](RF8)
 * [RF9](RF9)
 ----------
-#### Plan de Diseño de Pruebas
+#### [Plan de Diseño de Pruebas](DiseñoPruebas)
 #### Seguimiento de Calidad de Software
 #### [Registro Sprint Backlog](RegistroSprintBacklog)
