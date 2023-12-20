@@ -6,6 +6,7 @@ Este requisito o función consiste en, una vez realizado el préstamo de alguno 
 Para poder realizar una penalización necesitamos los siguientes datos:
 -	Id Usuario
 -	Id Ejemplar
+-	Id Préstamo
 -	Nombre
 -	Apellidos
 -	Fecha Fin Penalización
