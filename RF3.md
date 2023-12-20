@@ -4,10 +4,13 @@ Feature 3
 
 Dar de alta un ejemplar
 
-Este requisito o función es, al igual que los dos requisitos anteriores, bastante importante en nuestro proyecto. Al tener un título, debemos de poder crear ejemplares de este mismo para así poder realizar el préstamo de ejemplares de ese título, ya que, si no creamos ningún ejemplar, no podremos realizar prácticamente ninguna de las funciones siguientes. 
+Este requisito o función es, al igual que los dos requisitos anteriores, bastante importante en nuestro proyecto. Al tener un título, debemos de poder crear ejemplares de este mismo para así poder realizar el préstamo de ejemplares de ese título, ya que, si no creamos ningún ejemplar, no podremos realizar prácticamente ninguna de las funciones siguientes.  
+
 Para poder dar de alta un ejemplar de cualquier título debemos de tener una serie de datos, lo cuales serían estos: 
--	ISBN del título
--	Identificador del ejemplar 
+-	ISBN
+-	Id ejemplar
+-	Titulo     
+
 Al ser un requisito o funcionalidad muy parecida a dar de alta un título y depender de ella (si no tenemos un título, no podemos añadir un ejemplar de ese título), los errores que podemos tener con esta funcionalidad serán los mismos o muy parecidos a los de dar de alta, con alguno adicional:
 - Que el ID del ejemplar no coincida con el tipo esperado, es decir, que se introduzca otro tipo de dato o caracteres no válidos.
 - Que haya algún error con la base de datos del sistema.
