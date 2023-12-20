@@ -12,6 +12,7 @@ Para poder actualizar los datos de un título debemos de tener una serie de dato
 - Apellido del autor.
 - El tipo del título, es decir, si es libro o es revista.
 - Número de reserva.
+- Id Titulo.   
 
 Para dar de baja un título es necesario únicamente conocer su ISBN, al igual que para buscar el título.
 Al ser un requisito o funcionalidad muy parecida a dar de alta un título y que depende de ella, ya que si no tenemos ningún título creado no podremos actualizar la información de este ni tampoco podremos dar de baja ese título, los errores que podemos tener con esta funcionalidad serán los mismos o muy parecidos a los de dar de alta, incluyendo alguno único de esta funcionalidad:
