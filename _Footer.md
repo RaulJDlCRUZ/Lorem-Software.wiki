@@ -10,14 +10,14 @@ Se pretende desarrollar un sistema web para la gestión de una biblioteca atendi
 |Denisa Ioana Iusan             |DenisaIoana.Iusan@alu.uclm.es|
 |Sandra Blázquez Arriero        |Sandra.Blazquez4@alu.uclm.es|
 
-*Consulta la barra lateral para consultar los diferentes espacios de documentación asociados al proyecto de software, o bien puedes buscar en las páginas de la Wiki.*
+*Consulta la barra lateral para consultar los diferentes espacios de documentación asociados al proyecto de software, o bien puedes buscar en las páginas de la Wiki. También hay presente documentación en la carpeta /Documentacion en el repositorio.*
 
 -------------
 
-[SonarCloud](https://sonarcloud.io/project/overview?id=RaulJDlCRUZ_Lorem-Software)
+## [SonarCloud](https://sonarcloud.io/project/overview?id=RaulJDlCRUZ_Lorem-Software)
 
-[Wiki o Documentación](https://github.com/RaulJDlCRUZ/Lorem-Software/wiki)
+## [Wiki o Documentación](https://github.com/RaulJDlCRUZ/Lorem-Software/wiki)
 
-[Repositorio](https://github.com/RaulJDlCRUZ/Lorem-Software/)
+## [Repositorio](https://github.com/RaulJDlCRUZ/Lorem-Software/)
 
-[Proyecto](https://github.com/users/RaulJDlCRUZ/projects/1)
+## [Proyecto](https://github.com/users/RaulJDlCRUZ/projects/1)
