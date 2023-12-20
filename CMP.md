@@ -3,7 +3,7 @@
 La finalidad de este documento es exponer de manera organizada y extensa los procedimientos, responsabilidades y objetivos que tiene Lorem Software para el producto desarrollado.
 ##	Alcance del plan
 Lorem Software propone, a través de este escrito, aplicar este plan a un sistema de gestión de una biblioteca, que la misma empresa tendrá el deber de desarrollar a través de sus empleados, siguiendo las directrices del cliente final, por medio de requisitos funcionales.
-Dentro de la GC podemos encontrar algunas limitaciones. Algunas de ellas podemos relacionarlas al diseño de nuestra base de datos, el cual tendrá que ir ligado al entorno de desarrollo de la aplicación y al lenguaje de programación. No obstante, dentro del plan no se incluirá una formación para instalación y u¬¬¬¬¬so de la base de datos embebida, se sobreentiende que el equipo ya está formado y capacitado para poder trabajar.
+Dentro de la GC podemos encontrar algunas limitaciones. Algunas de ellas podemos relacionarlas al diseño de nuestra base de datos, el cual tendrá que ir ligado al entorno de desarrollo de la aplicación y al lenguaje de programación. No obstante, dentro del plan no se incluirá una formación para instalación y uso de la base de datos embebida, se sobreentiende que el equipo ya está formado y capacitado para poder trabajar.
 En los CdU se refleja que el usuario final tendrá la página web como interfaz, relegando la terminal de la máquina virtual de Java como medio de depuración, mas supondremos que no será necesario fraccionar del tiempo total de duración del proyecto en formación para el equipo acerca de creación de aplicaciones web, por lo que su aplicabilidad se llevará a cabo hasta la entrega del producto software y mantenimiento de este.
 ##	Relación con la organización y con otros proyectos
 En este caso, la organización cuenta con pocos meses de existencia y pocos integrantes, por lo que este es el primer encargo que acepta la compañía por parte de un cliente final, no obstante, los integrantes de la organización cuentan con años de experiencia en el desarrollo de aplicaciones Backend y Frontend para diversos clientes de numerosos ámbitos, tales como medicina, empresas musicales, multimedia, deportes, gastronomía, etc.
@@ -108,7 +108,7 @@ Para todo empleado de Lorem Software se le aplicarán una serie de políticas y 
 ##	Actividades planificadas, agenda y recursos
 ###	Agendas de la GC
 Dentro de los hitos que tiene Lorem Software, el más destacable es el establecimiento de la línea base de arquitectura, para poder lanzar un producto mínimo viable, lo cual tendrá lugar el día 15 de noviembre.
-No obstante, la agenda completa del proyecto se puede encontrar en la propia planificación del proyecto, donde se especifica qué días se asignará cada requisito funcional.
+No obstante, la agenda completa del proyecto se puede encontrar en la propia planificación del proyecto, donde se especifica qué días se asignará cada requisito funcional. Esta planificación podrá ser encontrada en la herramienta Github Projects, directamente asociada a la plataforma utilizada para colaborar en la implementación del sistema.
 ###	Recursos de la GC
 El objetivo de esta sección será exponer en un plano general los recursos con los que cuenta Lorem Software para poder desarrollar el producto software:
 -	**Personal:**
@@ -119,12 +119,22 @@ El objetivo de esta sección será exponer en un plano general los recursos con 
 -	**Entorno:**
 Nuestro entorno predefinido de desarrollo será Eclipse IDE for Java Developers. En él, se cuenta con integración con el lenguaje de programación Java, elaboración de documentación con JavaDoc y extensiones para DBeaver y Apache Maven.
 -	**Herramientas de desarrollo:**
-Eclipse IDE for Java Developers para la realización del código de nuestro proyecto.
-DBeaver como gestor de nuestra base de datos.
-Visual Paradigm como herramienta de bosquejos para diagramas de casos de uso y diseño.
+Eclipse IDE for Java Developers para la realización del código de nuestro proyecto.   
+DBeaver como gestor de nuestra base de datos.   
+Visual Paradigm como herramienta de bosquejos para diagramas de casos de uso y diseño.   
+Github Projects como herramienta de gestión y planificación del proyecto.   
+Github como plataforma de colaboración en la elaboración de documentación, código, etc.   
+Spring JPA como API que nos ayuda a los desarrolladores en operaciones de persistencia de datos en una base de datos relacional.
+Maven como herramienta gestora de dependencias.
+Sonar como herramienta para realizar pruebas y medir el funcionamiento del sistema.
+Junit + JaCoCo como herramienta para implementar el entorno de pruebas. JaCoCo es un plugin para la evaluación de cobertura de sentencia.
+
+
 -	**Capacitación:**
 El equipo deberá de saber: 
 *	Programación, preferiblemente en lenguaje Java.
+*	Protocolos de mantenimiento del sistema.
+*	Uso de herramientas diseñados para la elaboración de pruebas del sistema.
 *	Desarrollo de aplicaciones web y/o multiplataforma
 *	Gestión de bases de datos.
 *	Realización de documentación.
