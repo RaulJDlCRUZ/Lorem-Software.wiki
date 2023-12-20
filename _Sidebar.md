@@ -1,4 +1,4 @@
-###[Página Principal](Home)
+### [Página Principal](Home)
 ### Accesos Directos a Documentación
 #### Especificación de Requisitos
 * Aquí van los requisitos
