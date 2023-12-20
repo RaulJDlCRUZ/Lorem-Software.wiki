@@ -1,12 +1,9 @@
 ### [Página Principal](Home)
 -----------
 ### Accesos Directos a Documentación
-#### Especificación de Requisitos
-* Aquí van los requisitos
+#### [Especificación de Requisitos](ERS)
 #### Diagrama de Casos de Uso
-* Aqui va la foto
 #### Diagrama de Diseño
-* Aqui otra
 #### [Planificación del Proyecto](PlanificacionProyecto)
 #### [Plan de Gestión de Configuración](CMP)
 ### Requisitos, Análisis y Diseño de cada función
