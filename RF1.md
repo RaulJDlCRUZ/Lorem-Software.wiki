@@ -15,6 +15,7 @@ Para dar de alta un título debemos de saber una serie de datos como:
 -	Apellido del autor.
 -	El tipo del título, es decir, si es libro o es revista.
 -	Número de reserva.
+-	Id Titulo
 
 Al tener que realizar una gran cantidad de apuntes en nuestro requisito de dar de alta un título debemos de tener en cuenta los posibles casos de errores que podríamos llegar
 a tener al realizar la implementación de este caso:
