@@ -21,5 +21,6 @@
 * [RF9](RF9)
 ----------
 #### [Plan de Diseño de Pruebas](DiseñoPruebas)
+#### [Plan de Mantenimiento](Mantenimiento)
 #### [Seguimiento de Calidad de Software](GeneracionCalidad)
 #### [Registro Sprint Backlog](RegistroSprintBacklog)
