@@ -4,11 +4,11 @@ Reservar un ejemplar:
 
 Este requisito o función se basa en que un cliente realice la reserva de un ejemplar que quiera coger prestado posteriormente, esto está relacionado con hacer un préstamo de un ejemplar pero no del todo ya que, esto se realizaría cuando un usuario vaya a realizar el préstamo de un ejemplar pero, al buscarlo, no lo encontraría y entonces preguntaría al bibliotecario por el título del libro y los ejemplares de ese. El bibliotecario le indicaría que en esos momentos todos los ejemplares de ese título que está buscando no se encuentran disponibles ya que todos están prestados a otros usuarios pero le indicará que puede reservar un ejemplar para, cuando el primer usuario que devuelva su ejemplar de ese libro, se le avise y pueda así tomar prestado el ejemplar de ese libro.
 Para poder realizar una reserva de un ejemplar necesitamos los siguientes datos:
--	ISBN.
--	Título.
--	Número Reserva.
+
+-	id (núm. Reserva).
 -	Id Usuario.
--	Fecha.
+-	fechaReserva.
+-	Id Ejemplar.
 
 Al estar relacionado con el requisito de realizar el préstamo de un ejemplar, ya que, al reservar un ejemplar queremos realizar posteriormente a ello el préstamo de este, y además, si estamos reservando un ejemplar es porque al intentar tomar prestado un ejemplar no se pudo realizar el préstamo y estamos esperando a que llegue un ejemplar del título que estamos buscando para poder realizar ese préstamo, por lo tanto este requisito tendrá algún error de realizar un préstamo pero con errores únicos de realizar una reserva de un ejemplar:
 - Que cuando metamos algún dato del usuario alguno de ellos sea erróneo y no nos encuentre el usuario que quiere realizar la reserva.
