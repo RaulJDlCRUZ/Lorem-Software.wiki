@@ -5,11 +5,11 @@ Borrar las reservas:
 Este requisito o función consiste en, cuando ya se realizó una reserva y el usuario ya tiene el ejemplar que quería y por el cual realizó la reserva, esa reserva debe de ser borrada para no generar confusiones y dar prioridad a las siguientes reservas que se tengan en cola.
 También se puede borrar una reserva porque el mismo usuario que realizó la reserva indique que ya no necesita ese ejemplar o que ya no le interesa ese ejemplar y ya no quiere seguir con la reserva.
 Para poder borrar una reserva necesitamos los mismos datos que utilizamos en hacer una reserva de un ejemplar:
--	ISBN.
--	Título.
--	Número Reserva.
+
+-	id (núm. Reserva).
 -	Id Usuario.
--	Fecha.
+-	fechaReserva.
+-       id Ejemplar.
 
 Al ser un requisito o funcionalidad que está totalmente relacionada con realizar una reserva porque, si no se realiza una reserva entonces no podremos borrar una de estas reservas, por lo tanto, al igual que necesitan los mismos datos tendrán algunos errores iguales y otros que serán similares.
 - Que cuando metamos algún dato del usuario alguno de ellos sea erróneo y no nos encuentre el usuario al que queremos comprobar para ver si hizo anteriormente la reserva y posterior a ello poder borrársela.
